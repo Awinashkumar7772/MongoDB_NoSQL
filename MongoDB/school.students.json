@@ -1,0 +1,152 @@
+[{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d2"
+  },
+  "name": "Asha1",
+  "age": 22,
+  "course": "Java"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d3"
+  },
+  "name": "Ravi",
+  "age": 24,
+  "course": "Python"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d4"
+  },
+  "name": "Meera",
+  "age": 21,
+  "course": "SQL"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d5"
+  },
+  "name": "Karan",
+  "age": 23,
+  "course": "JavaScript"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d6"
+  },
+  "name": "Divya",
+  "age": 25,
+  "course": "Java"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d7"
+  },
+  "name": "Arjun",
+  "age": 20,
+  "course": "C++"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d8"
+  },
+  "name": "Sneha",
+  "age": 22,
+  "course": "Python"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441d9"
+  },
+  "name": "Vikram",
+  "age": 26,
+  "course": "SQL"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441da"
+  },
+  "name": "Neha",
+  "age": 23,
+  "course": "JavaScript"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441db"
+  },
+  "name": "Rohit",
+  "age": 21,
+  "course": "Java"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441dc"
+  },
+  "name": "Priya",
+  "age": 24,
+  "course": "Python"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441dd"
+  },
+  "name": "Ankit",
+  "age": 22,
+  "course": "C++"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441de"
+  },
+  "name": "Tanya",
+  "age": 25,
+  "course": "SQL"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441df"
+  },
+  "name": "Manoj",
+  "age": 23,
+  "course": "JavaScript"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441e0"
+  },
+  "name": "Isha",
+  "age": 20,
+  "course": "Java"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441e1"
+  },
+  "name": "Nikhil",
+  "age": 26,
+  "course": "Python"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441e2"
+  },
+  "name": "Pooja",
+  "age": 21,
+  "course": "C++"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441e3"
+  },
+  "name": "Sahil",
+  "age": 24,
+  "course": "SQL"
+},
+{
+  "_id": {
+    "$oid": "68d132a29d5366438c2441e4"
+  },
+  "name": "Kavya",
+  "age": 22,
+  "course": "JavaScript"
+}]
