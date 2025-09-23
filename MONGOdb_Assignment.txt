@@ -76,6 +76,76 @@ Q9 Create an index on the `author` field .
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+use EcommerceDB
+switched to db EcommerceDB
+use products
+switched to db products
+db.Products.insertMany([
+  {
+    name: "Wireless Mouse",
+    category: "Electronics",
+    price: 899.99,
+    stock: 120,
+    ratings: [4, 5, 5, 3, 4]
+  },
+  {
+    name: "Yoga Mat",
+    category: "Fitness",
+    price: 499.00,
+    stock: 75,
+    ratings: [5, 4, 4, 5, 5]
+  },
+  {
+    name: "Bluetooth Speaker",
+    category: "Electronics",
+    price: 1499.50,
+    stock: 60,
+    ratings: [4, 4, 3, 5, 4]
+  },
+  {
+    name: "Cotton T-Shirt",
+    category: "Apparel",
+    price: 299.00,
+    stock: 200,
+    ratings: [3, 4, 4, 3, 2]
+  },
+  {
+    name: "Ceramic Mug",
+    category: "Home & Kitchen",
+    price: 199.00,
+    stock: 150,
+    ratings: [5, 5, 4, 4, 5]
+  },
+  {
+    name: "Gaming Keyboard",
+    category: "Electronics",
+    price: 2499.00,
+    stock: 40,
+    ratings: [5, 4, 5, 5, 4]
+  }
+])
 
 
+Q3-Write a query to find all products with a price greater than 1000 and stock less than 20
+---db.Products.find({price:{$gt:1000},stock:{$lt:200}})
 
+
+Q4-Retrieve only the name and price of products in the category 'Electronics'
+---db.Products.find({category :"Electronics"},{name:1,price:1})
+
+Q5-Update the stock of a product after a purchase by reducing it by a given quantity
+---db.Products.updateOne({name:"Wireless Mouse"},{$inc:{stock: -1}})
+
+Q6-Delete products with no ratings or where stock equals zero
+---db.Products.deleteMany({$or[
+                       {stock:0},
+                       {rating:0}
+   ]})
+
+Q7-Find products where the average rating is greater than or equal to 4.5
+---db.Products.aggregate([{
+  $addFields: {
+    avgRating: {$avg: "$ratings"}}},{$match : {avgRating : {$gt:4.5}}}])
+
+Q8-Sort products by price in ascending order and limit the result to the top 3 cheapest products
+---db.Products.find().sort({price:1}).limit(3)
