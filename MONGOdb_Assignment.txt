@@ -1,0 +1,81 @@
+use libraryDB
+switched to db libraryDB
+db.Books.insertMany([
+  {
+    title: "To Kill a Mockingbird",
+    author: "Harper Lee",
+    year: 1960,
+    genre: ["Fiction", "Classic", "Coming-of-Age"],
+    available: true
+  },
+  {
+    title: "1984",
+    author: "George Orwell",
+    year: 1949,
+    genre: ["Dystopian", "Science Fiction", "Political Fiction"],
+    available: false
+  },
+  {
+    title: "The Great Gatsby",
+    author: "F. Scott Fitzgerald",
+    year: 1925,
+    genre: ["Classic", "Tragedy", "Historical"],
+    available: true
+  },
+  {
+    title: "The Hobbit",
+    author: "J.R.R. Tolkien",
+    year: 1937,
+    genre: ["Fantasy", "Adventure", "Children's Literature"],
+    available: true
+  },
+  {
+    title: "Pride and Prejudice",
+    author: "Jane Austen",
+    year: 1813,
+    genre: ["Romance", "Classic", "Satire"],
+    available: false
+  }
+]);
+
+
+
+
+
+Q3-3. Write a query to find all books published after 2015
+---db.Books.find({year : {$gt : 1920}})
+
+
+Q4- Retrieve only the `title` and `author` of books where `available` is true.
+---db.Books.find({available : {$eq : true}},
+              {title:1, author:1, _id : 0})
+
+
+Q5 Update the availability of a specific book to false when it is borrowed
+---db.Books.updateOne({year : 1960},
+                   {$set : {available : false}})
+
+
+Q6 Delete books of a particular genre (e.g., 'Magazine')
+---db.Books.deleteMany({genre : "Classic"})
+
+
+Q7 Find books where genre contains 'Science' or publication year is greater than 2020
+---db.Books.find({$or : [
+              {genre : "Fantasy"},
+              {year : {$gt : 1940}}]})
+
+
+Q8 Sort the books by publication year in descending order.
+---db.Books.find().sort({year : -1})
+
+
+Q9 Create an index on the `author` field .
+---db.Books.createIndex({author:1})
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
